@@ -1,6 +1,6 @@
 # MVP Features List
 
-Connectĭd is a network and business focused social media website where users can interact with, create and join other networks.
+Connectĭd is a network and business focused social media website where users can interact with, create and join other networks while maintaining a professional environment
 
 ## New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
