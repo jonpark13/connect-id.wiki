@@ -1,1 +1,1 @@
-![connectid_schemaa](https://user-images.githubusercontent.com/36808975/203395656-bc152710-ed34-444d-a8d1-cc0195fddb31.png)
+![connectid_schema](https://user-images.githubusercontent.com/36808975/203395860-af5d0946-5743-46b0-abb4-d531cc5c757f.png)
